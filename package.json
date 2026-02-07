@@ -1,0 +1,33 @@
+{
+  "name": "@anamnesis/openclaw-extension",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "compile": "npx hardhat compile",
+    "deploy": "node contracts/deploy.cjs",
+    "deploy:local": "npx hardhat run contracts/deploy.cjs --network localhost",
+    "test": "npx hardhat test"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ]
+  },
+  "dependencies": {
+    "@coinbase/cdp-sdk": "^1.44.0",
+    "@coinbase/coinbase-sdk": "^0.25.0",
+    "@sinclair/typebox": "^0.34.0",
+    "pinata": "^1.0.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "hardhat": "^2.22.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.4.0"
+  }
+}
